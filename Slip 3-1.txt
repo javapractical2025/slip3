@@ -1,0 +1,29 @@
+Slip 3-Write a program to accept ‘n’ name of cities from the user and
+sort them in ascending order.
+
+import java.util.Scanner;
+import java.util.Arrays;
+public class Slip3
+{
+public static void main(String[] args)
+{
+Scanner scanner = new Scanner(System.in);
+System.out.print(&quot;Enter the number of cities: &quot;);
+int n = scanner.nextInt();
+String cities[] = new String[n];
+System.out.print(&quot;Enter the name of city&quot;);
+for (int i = 0; i &lt; n; i++)
+{
+
+cities[i] = scanner.next();
+}
+Arrays.sort(cities);
+
+System.out.println(&quot;cities in ascending order:&quot;);
+for (String c: cities)
+{
+System.out.println(c);
+}
+
+}
+}
